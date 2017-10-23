@@ -1,5 +1,5 @@
 Welcome to the bengine wiki!
 
 
-- [ ] write wiki
+- [X] write wiki
 - [ ] do another thing
